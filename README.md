@@ -1,0 +1,2 @@
+# Dataset-Augmentation-YOLOv8-Training-for-Multi-Class-Traffic-Detection
+Implemented a full YOLOv8 training and augmentation workflow on the Dhaka AI traffic dataset, covering 21 custom object classes (e.g., bus, car, rickshaw, motorbike). Loaded pretrained YOLOv8 weights and executed controlled training runs, and inspecting internal dataloaders and augmentation pipelines to understand how Ultralytics applies mosaic
